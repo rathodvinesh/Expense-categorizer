@@ -1,0 +1,6 @@
+@Smart_Expense_Categorizer_API_HostAddress = http://localhost:5227
+
+GET {{Smart_Expense_Categorizer_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
